@@ -16,5 +16,12 @@ Currently, it is free till December 2021. The company has the right to revise it
 ### How do you support new artists?
 We are helping artists by providing 1 free XTZ, with that you can mint 6-8 NFTs.
 
+### How do I edit the description of my NFT after I minted it?
+A transaction on a blockchain is irreversible. Once minted, you cannot edit the title, description, or tags. We recommend you consider burning it.
+
+### Nothing is working and I've tried all the troubleshooting possible. What should I do?
+We recommend waiting at least one day. The developers are constantly pushing updates to the site, and sometimes patience is the best answer.
+
+
 
 
