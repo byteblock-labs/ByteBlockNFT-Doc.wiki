@@ -8,7 +8,7 @@ We support Beacon and all of its supported wallets: Temple, Spire, Galleon, and 
 In the coming releases, we will support user verification through TzKT’s verified user system. There will also be additional functionality for flagging NFTs that have copy-minted/illegal content. Users may risk losing verification status due to malicious behavior. We will be enriching our system with advanced AI technologies. 
 
 ### What are the supported NFT file types?
-We currently support the following types: JPG, PNG, GIF, WEBP, SVG, MP4, WebM, Ogg, Gltf, and Glb. (There will be more types added in the future!)
+We currently support the following types: Music, JPG, PNG, GIF, WEBP, SVG, MP4, WebM, Ogg, Gltf, and Glb. (There will be more types added in the future!)
 
 ### What is the fee on the marketplace?
 Currently, it is 1%.
